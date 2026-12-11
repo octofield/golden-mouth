@@ -1,0 +1,23 @@
+speech_id,speaker,event,video_id,start_local,tz,time_source
+S01,黃仁勳,GTC 2023,DiGB5uAYKAg,2023-03-21 08:00,America/Los_Angeles,event schedule
+S02,黃仁勳,Computex 2023,i-wpzS9ZsCs,2023-05-29 11:00,Asia/Taipei,event schedule
+S03,黃仁勳,SIGGRAPH 2023,Z2VBKerS63A,2023-08-08 08:00,America/Los_Angeles,event schedule
+S04,黃仁勳,GTC 2024,Y2F8yisiS6E,2024-03-18 13:00,America/Los_Angeles,YouTube live start + schedule
+S05,黃仁勳,Computex 2024,pKXDVsWZmUU,2024-06-02 19:00,Asia/Taipei,event schedule
+S06,黃仁勳,CES 2025,k82RwXqZHY8,2025-01-06 18:30,America/Los_Angeles,event schedule
+S07,黃仁勳,GTC 2025,_waPvOwL9Z8,2025-03-18 10:00,America/Los_Angeles,YouTube live start + schedule
+S08,黃仁勳,Computex 2025,TLzna9__DnI,2025-05-19 11:00,Asia/Taipei,event schedule
+S09,黃仁勳,GTC Paris 2025,X9cHONwKkn4,2025-06-11 11:00,Europe/Paris,YouTube live start + schedule
+S10,黃仁勳,GTC Washington DC 2025,lQHK61IDFH4,2025-10-28 12:00,America/New_York,event schedule
+S11,蘇姿丰,CES 2023,OMxU4BDIm4M,2023-01-04 18:30,America/Los_Angeles,YouTube live start + schedule
+S12,蘇姿丰,Data Center & AI Technology Premiere 2023,l3pe_qx95E0,2023-06-13 10:00,America/Los_Angeles,event schedule
+S13,蘇姿丰,Advancing AI 2023,tfSZqjxsr0M,2023-12-06 10:00,America/Los_Angeles,event schedule
+S14,蘇姿丰,Computex 2024,MCi8jgALPYA,2024-06-03 09:30,Asia/Taipei,event schedule
+S15,蘇姿丰,Advancing AI 2024,vJ8aEO6ggOs,2024-10-10 09:00,America/Los_Angeles,YouTube live start + schedule
+S16,蘇姿丰,Advancing AI 2025,5dmFa9iXPWI,2025-06-12 09:30,America/Los_Angeles,event schedule
+S17,納德拉,Build 2023,FaV0tIaWWEg,2023-05-23 09:00,America/Los_Angeles,event schedule
+S18,納德拉,Inspire 2023,RhwVMt_XCUE,2023-07-18 08:30,America/Los_Angeles,event schedule
+S19,納德拉,Ignite 2023,FZhbJZEgKQ4,2023-11-15 09:00,America/Los_Angeles,event schedule
+S20,納德拉,Build 2024,8OviTSFqucI,2024-05-21 09:00,America/Los_Angeles,event schedule
+S21,納德拉,Ignite 2024,3YiB2OvK6sY,2024-11-19 08:30,America/Chicago,event schedule
+S22,納德拉,Build 2025,ceV3RsG946s,2025-05-19 09:00,America/Los_Angeles,event schedule

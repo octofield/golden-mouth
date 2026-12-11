@@ -1,0 +1,14 @@
+{
+ "非文字基準": {
+  "clf__C": 10
+ },
+ "NB": {
+  "clf__alpha": 0.1
+ },
+ "KNN": {
+  "clf__n_neighbors": 3
+ },
+ "SVM": {
+  "clf__C": 1
+ }
+}

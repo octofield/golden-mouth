@@ -1,0 +1,42 @@
+DiGB5uAYKAg|ERR
+i-wpzS9ZsCs|ERR
+Z2VBKerS63A|20230809|NA|1691618117|False|NVIDIA Keynote at SIGGRAPH 2023
+Y2F8yisiS6E|20240318|1710790798|1710800531|True|GTC March 2024 Keynote with NVIDIA CEO Jensen Huang
+pKXDVsWZmUU|ERR
+k82RwXqZHY8|ERR
+_waPvOwL9Z8|20250318|1742316022|1742327287|True|GTC March 2025 Keynote with NVIDIA CEO Jensen Huang
+TLzna9__DnI|ERR
+X9cHONwKkn4|20250611|1749630641|1749639077|True|NVIDIA CEO Jensen Huang Live GTC Paris Keynote at VivaTech 2025
+lQHK61IDFH4|ERR
+OMxU4BDIm4M|20230105|1672885274|1672891841|True|AMD at CES 2023
+l3pe_qx95E0|ERR
+tfSZqjxsr0M|ERR
+MCi8jgALPYA|ERR
+vJ8aEO6ggOs|20241010|1728575429|1728584741|True|Advancing AI 2024 @AMD
+5dmFa9iXPWI|ERR
+fKwj_td_c4I|ERR
+FaV0tIaWWEg|ERR
+FZhbJZEgKQ4|ERR
+8OviTSFqucI|ERR
+3YiB2OvK6sY|ERR
+ceV3RsG946s|ERR
+-JSecnudwvY|ERR
+WJoaV5NnPtw|ERR
+DiGB5uAYKAg|20230321|NA|NA|NA|GTC 2023 Keynote with NVIDIA CEO Jensen Huang
+i-wpzS9ZsCs|20230530|NA|1685459721|False|NVIDIA Keynote at COMPUTEX 2023
+pKXDVsWZmUU|20240602|NA|NA|NA|NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2024
+k82RwXqZHY8|20250107|NA|NA|NA|NVIDIA CEO Jensen Huang Keynote at CES 2025
+TLzna9__DnI|20250519|NA|NA|NA|NVIDIA CEO Jensen Huang Keynote at COMPUTEX 2025
+lQHK61IDFH4|20251028|NA|NA|NA|NVIDIA GTC Washington, D.C. Keynote with CEO Jensen Huang
+l3pe_qx95E0|20230613|NA|NA|True|AMD Data Center & AI Technology Premiere
+tfSZqjxsr0M|20231206|NA|NA|NA|AMD Presents: Advancing AI
+MCi8jgALPYA|20240603|NA|NA|NA|AMD at Computex 2024: AMD AI and High-Performance Computing with Dr. Lisa Su
+5dmFa9iXPWI|20250612|NA|NA|NA|AMD Advancing AI Keynote
+fKwj_td_c4I|20251111|NA|NA|NA|AMD Financial Analyst Day | 🔴 WATCH LIVE | November 11, 2025
+FaV0tIaWWEg|20230524|NA|NA|NA|Full Keynote | Satya Nadella at Microsoft Build 2023
+FZhbJZEgKQ4|20231116|NA|NA|NA|Full Keynote: Satya Nadella at Microsoft Ignite 2023
+8OviTSFqucI|20240521|NA|NA|NA|Full Keynote: Satya Nadella at Microsoft Build 2024
+3YiB2OvK6sY|20241119|NA|NA|False|Full Keynote: Satya Nadella at Microsoft Ignite 2024
+ceV3RsG946s|20250520|NA|NA|NA|Microsoft Build 2025 | Satya Nadella Opening Keynote
+-JSecnudwvY|20261120|NA|NA|NA|Microsoft Ignite opening keynote | KEY01
+WJoaV5NnPtw|20250106|NA|NA|NA|AMD at CES 2025

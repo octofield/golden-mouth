@@ -1,0 +1,119 @@
+ticker,market,name_zh,aliases,ci_aliases,group
+NVDA,US,輝達,NVIDIA|Nvidia|NVDA|Jensen Huang|Jensen|GeForce|輝達,nvidia|$nvda,ai_chip
+AMD,US,超微,AMD|Advanced Micro Devices|Lisa Su|Radeon|Ryzen|Instinct MI300|MI300X|MI300|MI325X|MI350|MI355X|(?<!美)超微,$amd,ai_chip
+MSFT,US,微軟,Microsoft|MSFT|Azure|Satya Nadella|Satya|Copilot|LinkedIn|微軟,microsoft|$msft,cloud
+TSLA,US,特斯拉,Tesla|TSLA|Cybertruck|Model Y|Model 3|特斯拉,tesla|$tsla,ev
+INTC,US,英特爾,Intel|INTC|Xeon|英特爾,intel|$intc,ai_chip
+AAPL,US,蘋果,Apple|AAPL|iPhone|蘋果,$aapl,device
+GOOGL,US,Alphabet,Google|Alphabet|GOOGL|DeepMind|Gemini|谷歌,google|$googl,cloud
+AMZN,US,亞馬遜,Amazon|AWS|Amazon Web Services|AMZN|亞馬遜,$amzn,cloud
+META,US,Meta,Meta|Facebook|Instagram|WhatsApp|Zuckerberg|Llama|臉書,$meta,cloud
+ORCL,US,甲骨文,Oracle|ORCL|Larry Ellison|甲骨文,$orcl,cloud
+AVGO,US,博通,Broadcom|AVGO|博通,broadcom,ai_chip
+SMCI,US,美超微,Supermicro|Super Micro|SMCI|美超微,supermicro,server
+DELL,US,戴爾,Dell|Dell Technologies|Michael Dell|戴爾,,server
+HPE,US,慧與,HPE|Hewlett Packard Enterprise|慧與,,server
+HPQ,US,惠普,HP Inc|惠普,,device
+IBM,US,IBM,IBM,,cloud
+CRM,US,Salesforce,Salesforce|Marc Benioff,salesforce,software
+SAP,US,SAP,SAP,,software
+NOW,US,ServiceNow,ServiceNow,servicenow,software
+CSCO,US,思科,Cisco|思科,,network
+QCOM,US,高通,Qualcomm|Snapdragon|高通,qualcomm,ai_chip
+ARM,US,安謀,Arm Holdings|安謀,,ai_chip
+MU,US,美光,Micron|美光,,memory
+ASML,US,艾司摩爾,ASML|艾司摩爾,,semi_equip
+PLTR,US,Palantir,Palantir,palantir,software
+SNOW,US,Snowflake,Snowflake,,software
+ADBE,US,Adobe,Adobe,,software
+UBER,US,Uber,Uber,,platform
+NFLX,US,Netflix,Netflix,netflix,platform
+RIVN,US,Rivian,Rivian,rivian,ev
+F,US,福特,Ford Motor|Ford|福特,,ev
+GM,US,通用汽車,General Motors|GM|通用汽車,,ev
+TM,US,豐田,Toyota|豐田,toyota,ev
+DIS,US,迪士尼,Disney|迪士尼,,platform
+2330.TW,TW,台積電,TSMC|台積電|Taiwan Semiconductor|TSM,tsmc,ai_chip
+2317.TW,TW,鴻海,Foxconn|Hon Hai|鴻海|富士康,foxconn,server
+2382.TW,TW,廣達,Quanta|廣達|QCT,,server
+3231.TW,TW,緯創,Wistron|緯創,,server
+6669.TW,TW,緯穎,Wiwynn|緯穎,,server
+2357.TW,TW,華碩,ASUS|Asus|華碩,,server
+2376.TW,TW,技嘉,Gigabyte|GIGABYTE|技嘉,,server
+2377.TW,TW,微星,MSI|微星,,device
+2353.TW,TW,宏碁,Acer|宏碁,,device
+2324.TW,TW,仁寶,Compal|仁寶,,device
+2356.TW,TW,英業達,Inventec|英業達,,server
+4938.TW,TW,和碩,Pegatron|和碩,,device
+2308.TW,TW,台達電,Delta Electronics|台達電|台達,,power
+3711.TW,TW,日月光投控,ASE|日月光|SPIL|矽品,,semi_pkg
+2449.TW,TW,京元電子,KYEC|King Yuan|京元電,,semi_pkg
+3017.TW,TW,奇鋐,Asia Vital Components|奇鋐,,cooling
+2395.TW,TW,研華,Advantech|研華,,ipc
+5274.TWO,TW,信驊,Aspeed|ASPEED|信驊,,ai_chip
+2454.TW,TW,聯發科,MediaTek|聯發科,mediatek,ai_chip
+3037.TW,TW,欣興,Unimicron|欣興,,pcb
+2345.TW,TW,智邦,Accton|智邦,,network
+3443.TW,TW,創意,Global Unichip|創意電子,,ai_chip
+3661.TW,TW,世芯-KY,Alchip|世芯,,ai_chip
+2301.TW,TW,光寶科,Lite-On|LITEON|光寶,,power
+2303.TW,TW,聯電,UMC|United Microelectronics|聯電,,ai_chip
+3324.TWO,TW,雙鴻,Auras|雙鴻,,cooling
+3653.TW,TW,健策,Jentech|健策,,cooling
+2368.TW,TW,金像電,Gold Circuit|金像電,,pcb
+2383.TW,TW,台光電,Elite Material|台光電,,pcb
+3533.TW,TW,嘉澤,Lotes|嘉澤,,connector
+2059.TW,TW,川湖,King Slide|川湖,,server
+8210.TW,TW,勤誠,Chenbro|勤誠,,server
+6515.TW,TW,穎崴,WinWay|穎崴,,semi_test
+6223.TWO,TW,旺矽,MPI Corporation|旺矽,,semi_test
+2408.TW,TW,南亞科,Nanya Technology|南亞科,,memory
+2344.TW,TW,華邦電,Winbond|華邦電,,memory
+2379.TW,TW,瑞昱,Realtek|瑞昱,,ai_chip
+3034.TW,TW,聯詠,Novatek|聯詠,,ai_chip
+2360.TW,TW,致茂,Chroma ATE|致茂,,semi_test
+3131.TWO,TW,弘塑,Grand Process Technology|弘塑,,semi_equip
+3583.TW,TW,辛耘,Scientech|辛耘,,semi_equip
+2327.TW,TW,國巨,Yageo|國巨,,component
+6274.TWO,TW,台燿,TUC|台燿,,pcb
+4958.TW,TW,臻鼎-KY,Zhen Ding|臻鼎,,pcb
+3044.TW,TW,健鼎,Tripod Technology|健鼎,,pcb
+1519.TW,TW,華城,Fortune Electric|華城,,power
+1503.TW,TW,士電,Shihlin Electric|士電,,power
+2049.TW,TW,上銀,HIWIN|上銀,,robotics
+2474.TW,TW,可成,Catcher Technology|可成,,component
+3008.TW,TW,大立光,Largan|大立光,,component
+4904.TW,TW,遠傳,Far EasTone|遠傳,,telecom
+2412.TW,TW,中華電,Chunghwa Telecom|中華電,,telecom
+6409.TW,TW,旭隼,Voltronic|旭隼,,power
+3665.TW,TW,貿聯-KY,BizLink|貿聯,,connector
+2421.TW,TW,建準,Sunon|建準,,cooling
+BA,US,波音,Boeing,boeing,industrial
+LMT,US,洛克希德馬丁,Lockheed Martin|Lockheed,lockheed,industrial
+WMT,US,沃爾瑪,Walmart,walmart,retail
+KO,US,可口可樂,Coca-Cola|Coca Cola|Coke,coca-cola,consumer
+XOM,US,埃克森美孚,ExxonMobil|Exxon,exxon,energy
+CVX,US,雪佛龍,Chevron,chevron,energy
+CMCSA,US,康卡斯特,Comcast|NBCUniversal,comcast,media
+PARA,US,派拉蒙,Paramount|CBS,paramount,media
+NYT,US,紐約時報,New York Times|NYTimes|NY Times,new york times,media
+FOXA,US,福斯,Fox News|Fox Corporation,fox news,media
+MAT,US,美泰,Mattel,mattel,consumer
+HOG,US,哈雷,Harley-Davidson|Harley Davidson,harley,consumer
+DJT,US,川普媒體科技,Trump Media|Truth Social|DJT,truth social,media
+JPM,US,摩根大通,JPMorgan|JP Morgan|Jamie Dimon,jpmorgan,finance
+GS,US,高盛,Goldman Sachs|Goldman,goldman,finance
+BAC,US,美國銀行,Bank of America,bank of america,finance
+PFE,US,輝瑞,Pfizer,pfizer,pharma
+MRNA,US,莫德納,Moderna,moderna,pharma
+LLY,US,禮來,Eli Lilly,eli lilly,pharma
+NVO,US,諾和諾德,Novo Nordisk,novo nordisk,pharma
+AMGN,US,安進,Amgen,amgen,pharma
+CRWD,US,CrowdStrike,CrowdStrike,crowdstrike,software
+COIN,US,Coinbase,Coinbase,coinbase,finance
+SNAP,US,Snap,Snapchat|Snap Inc,snapchat,platform
+PINS,US,Pinterest,Pinterest,pinterest,platform
+SPOT,US,Spotify,Spotify,spotify,platform
+SHOP,US,Shopify,Shopify,shopify,software
+ABNB,US,Airbnb,Airbnb,airbnb,platform
+DUOL,US,多鄰國,Duolingo,duolingo,software

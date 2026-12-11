@@ -1,0 +1,12 @@
+pandas>=3.0
+numpy>=2.0
+scikit-learn>=1.5
+scipy>=1.13
+statsmodels>=0.14
+yfinance
+matplotlib>=3.8
+torch            # CPU 版即可：pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers>=5.0
+tokenizers
+huggingface_hub
+ftfy             # 修正逐字稿與貼文的亂碼

@@ -1,0 +1,21 @@
+# Python 快取
+__pycache__/
+*.pyc
+
+# BERT 向量快取（可由 models_bert.py 重新產生）
+data/processed/emb_*.npy
+data/processed/emb_ids.csv
+data/processed/variants/**/emb_*.npy
+
+# 系統／編輯器雜檔
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.env
+
+whos_mouth_v2/*
+backup_stage3/*
+data/processed_v1/*
+results_v1/*
+work.pdf
