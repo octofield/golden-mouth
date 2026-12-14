@@ -12,7 +12,8 @@ for f in font_manager.findSystemFonts():
     if "NotoSansCJK-Regular" in f or "NotoSansCJK-Medium" in f:
         font_manager.fontManager.addfont(f)
 plt.rcParams.update({
-    "font.family": ["Microsoft JhengHei", "Noto Sans CJK TC", "Noto Sans CJK JP", "DejaVu Sans"],
+    "font.family": ["Microsoft JhengHei", "PingFang TC", "Heiti TC", "Noto Sans CJK TC", "Noto Sans TC",
+                    "Noto Sans CJK JP", "Arial Unicode MS", "WenQuanYi Zen Hei", "DejaVu Sans"],  # 依序找可用的中文字型
     "axes.spines.top": False, "axes.spines.right": False,
     "axes.edgecolor": "#999999", "axes.labelcolor": "#191919", "xtick.color": "#666666", "ytick.color": "#666666",
     "axes.grid": True, "grid.color": "#e6e6e6", "grid.linewidth": 0.8, "axes.axisbelow": True, "font.size": 10,

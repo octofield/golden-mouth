@@ -26,3 +26,5 @@ figures_stage4_replies/*
 data/processed_stage4/*
 # 原始大檔（馬斯克 JSON、川普全貼文）
 data/raw/tweets/source/*
+
+*.docx
