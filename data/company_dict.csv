@@ -100,7 +100,7 @@ NYT,US,紐約時報,New York Times|NYTimes|NY Times,new york times,media
 FOXA,US,福斯,Fox News|Fox Corporation,fox news,media
 MAT,US,美泰,Mattel,mattel,consumer
 HOG,US,哈雷,Harley-Davidson|Harley Davidson,harley,consumer
-DJT,US,川普媒體科技,Trump Media|Truth Social|DJT,truth social,media
+DJT,US,川普媒體科技,Trump Media|Truth Social,truth social|$djt,media
 JPM,US,摩根大通,JPMorgan|JP Morgan|Jamie Dimon,jpmorgan,finance
 GS,US,高盛,Goldman Sachs|Goldman,goldman,finance
 BAC,US,美國銀行,Bank of America,bank of america,finance

@@ -1,30 +1,31 @@
-speech_id,speaker,event,video_id,start_local,tz,time_source,form
-I01,皮查伊,Google I/O 2023,ixRanV-rdAQ,2023-05-10 10:00,America/Los_Angeles,event schedule,演講
-I02,皮查伊,Google I/O 2024,uFroTufv6es,2024-05-14 10:00,America/Los_Angeles,event schedule,演講
-I03,皮查伊,Google I/O 2025,eIUqw3_YcCI,2025-05-20 10:00,America/Los_Angeles,event schedule,演講
-I04,皮查伊,Sundar Pichai: CEO of Google and Alphabet | Lex Fridman Podc,9V6tWC4CdFQ,2025-06-05 13:46,America/New_York,YouTube publish time,專訪
-I06,皮查伊,"Building the Future: Sundar Pichai on A.I., Regulation and W",OsxwBmp3iFU,2024-12-05 20:42,America/New_York,YouTube publish time,專訪
-I08,奧特曼,OpenAI DevDay 2023,U9mJuUkhUzk,2023-11-06 10:00,America/Los_Angeles,event schedule,演講
-I09,奧特曼,OpenAI DevDay 2025,hS1YqcewH0c,2025-10-06 10:00,America/Los_Angeles,event schedule,演講
-I10,奧特曼,"Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya",jvqFAi7vkBc,2024-03-18 11:03,America/New_York,YouTube publish time,專訪
-I11,奧特曼,"Sam Altman: OpenAI CEO on GPT-4, ChatGPT, and the Future of ",L_Guz73e6fw,2023-03-25 14:03,America/New_York,YouTube publish time,專訪
-I12,奧特曼,"Sam Altman on Stargate, Humanoid Robots and OpenAI's Future ",yTu0ak4GoyM,2025-06-12 08:01,America/New_York,YouTube publish time,專訪
-I13,奧特曼,OpenAI CEO Sam Altman on the Future of AI,A5uMNMAWi3E,2023-06-22 12:56,America/New_York,YouTube publish time,專訪
-I14,阿莫迪,"Dario Amodei: Anthropic CEO on Claude, AGI & the Future of A",ugvHCXCOmm4,2024-11-11 14:29,America/New_York,YouTube publish time,專訪
-I15,阿莫迪,Dario Amodei (Anthropic CEO) — The hidden pattern behind eve,Nlkk3glap_U,2023-08-08 09:40,America/New_York,YouTube publish time,專訪
-I20,黃仁勳,Nvidia CEO Jensen Huang On How His Big Bet On A.I. Is Finall,_-wjA4XlBl4,2023-03-19 12:00,America/New_York,YouTube publish time,專訪
-I21,黃仁勳,Nvidia CEO Jensen Huang: Want to be part of almost everythin,y2ab3A_pBiY,2025-10-08 09:23,America/New_York,YouTube publish time,專訪
-I24,黃仁勳,"NVIDIA: OpenAI, Future of Compute, and the American Dream  |",pE6sw_E9Gh0,2025-09-25 23:36,America/New_York,YouTube publish time,專訪
-I25,黃仁勳,Ep17. Welcome Jensen Huang | BG2 w/ Bill Gurley & Brad Gerst,bUrCR4jQQg8,2024-10-13 07:47,America/New_York,YouTube publish time,專訪
-I27,黃仁勳,Joe Rogan Experience #2422 - Jensen Huang,3hptKYix4X8,2025-12-03 13:00,America/New_York,YouTube publish time,專訪
-I29,蘇姿丰,AMD CEO Lisa Su dismisses AI spending fears: 'It's the right,BLQu0a7m5us,2025-11-12 09:29,America/New_York,YouTube publish time,專訪
-I30,蘇姿丰,AMD CEO Lisa Su goes one-on-one with Jim Cramer,u_BMnNXH-4w,2024-09-18 20:27,America/New_York,YouTube publish time,專訪
-I33,蘇姿丰,"AMD CEO Lisa Su on Trump's AI Action Plan, Cost of Chips",NNnVxcrjlkw,2025-07-24 08:13,America/New_York,YouTube publish time,專訪
-I34,蘇姿丰,AMD's CEO Wants to Chip Away at Nvidia's Lead | The Circuit ,8Ve5SAFPYZ8,2024-12-05 20:00,America/New_York,YouTube publish time,專訪
-I35,納德拉,Satya Nadella — Microsoft’s AGI plan & quantum breakthrough,4GLSzuYXh6w,2025-02-19 10:59,America/New_York,YouTube publish time,專訪
-I36,納德拉,Satya Nadella – How Microsoft thinks about AGI,8-boBsWcr5A,2025-11-12 12:02,America/New_York,YouTube publish time,專訪
-I37,納德拉,Satya Nadella | BG2 w/ Bill Gurley & Brad Gerstner,9NtsnzRFJ_o,2024-12-12 13:20,America/New_York,YouTube publish time,專訪
-I39,納德拉,Satya Nadella describes how lessons from Microsoft’s history,L2OPYYthw4c,2025-11-18 04:50,America/New_York,YouTube publish time,專訪
-I40,馬斯克,"Tesla CEO Elon Musk: I'll say what I want to say, and if we ",6sUwRiIncKU,2023-05-16 19:26,America/New_York,YouTube publish time,專訪
-I41,馬斯克,"‘Tesla AI Is Actually Very Advanced:’ Elon Musk on AI, China",PDy7s1SDDn4,2023-05-24 00:05,America/New_York,YouTube publish time,專訪
-I42,馬斯克,"FULL: Elon Musk Live from the Qatar Economic Forum | Elon, I",iqd8D48mYhQ,2025-05-20 14:34,America/New_York,YouTube publish time,專訪
+speech_id,speaker,event,video_id,start_local,tz,time_source,form,時間類型
+I01,皮查伊,Google I/O 2023,ixRanV-rdAQ,2023-05-10 10:00,America/Los_Angeles,event schedule,演講,演講
+I02,皮查伊,Google I/O 2024,uFroTufv6es,2024-05-14 10:00,America/Los_Angeles,event schedule,演講,演講
+I03,皮查伊,Google I/O 2025,eIUqw3_YcCI,2025-05-20 10:00,America/Los_Angeles,event schedule,演講,演講
+I04,皮查伊,Sundar Pichai: CEO of Google and Alphabet | Lex Fridman Podc,9V6tWC4CdFQ,2025-06-05 13:46,America/New_York,YouTube publish time,專訪,podcast
+I06,皮查伊,"Building the Future: Sundar Pichai on A.I., Regulation and W",OsxwBmp3iFU,2024-12-04 16:30,America/New_York,活動日 2024-12-04（DealBook Summit 現場，時刻不明，保守設為盤後）,專訪,現場活動
+I08,奧特曼,OpenAI DevDay 2023,U9mJuUkhUzk,2023-11-06 10:00,America/Los_Angeles,event schedule,演講,演講
+I09,奧特曼,OpenAI DevDay 2025,hS1YqcewH0c,2025-10-06 10:00,America/Los_Angeles,event schedule,演講,演講
+I10,奧特曼,"Sam Altman: OpenAI, GPT-5, Sora, Board Saga, Elon Musk, Ilya",jvqFAi7vkBc,2024-03-18 11:03,America/New_York,YouTube publish time,專訪,podcast
+I11,奧特曼,"Sam Altman: OpenAI CEO on GPT-4, ChatGPT, and the Future of ",L_Guz73e6fw,2023-03-25 14:03,America/New_York,YouTube publish time,專訪,podcast
+I12,奧特曼,"Sam Altman on Stargate, Humanoid Robots and OpenAI's Future ",yTu0ak4GoyM,2025-06-12 08:01,America/New_York,YouTube publish time,專訪,電視
+I13,奧特曼,OpenAI CEO Sam Altman on the Future of AI,A5uMNMAWi3E,2023-06-22 12:56,America/New_York,YouTube publish time,專訪,現場活動
+I14,阿莫迪,"Dario Amodei: Anthropic CEO on Claude, AGI & the Future of A",ugvHCXCOmm4,2024-11-11 14:29,America/New_York,YouTube publish time,專訪,podcast
+I15,阿莫迪,Dario Amodei (Anthropic CEO) — The hidden pattern behind eve,Nlkk3glap_U,2023-08-08 09:40,America/New_York,YouTube publish time,專訪,podcast
+I20,黃仁勳,Nvidia CEO Jensen Huang On How His Big Bet On A.I. Is Finall,_-wjA4XlBl4,2023-03-19 12:00,America/New_York,YouTube publish time,專訪,電視
+I21,黃仁勳,Nvidia CEO Jensen Huang: Want to be part of almost everythin,y2ab3A_pBiY,2025-10-08 09:23,America/New_York,YouTube publish time,專訪,電視
+I24,黃仁勳,"NVIDIA: OpenAI, Future of Compute, and the American Dream  |",pE6sw_E9Gh0,2025-09-25 23:36,America/New_York,YouTube publish time,專訪,podcast
+I25,黃仁勳,Ep17. Welcome Jensen Huang | BG2 w/ Bill Gurley & Brad Gerst,bUrCR4jQQg8,2024-10-13 07:47,America/New_York,YouTube publish time,專訪,podcast
+I27,黃仁勳,Joe Rogan Experience #2422 - Jensen Huang,3hptKYix4X8,2025-12-03 13:00,America/New_York,YouTube publish time,專訪,podcast
+I29,蘇姿丰,AMD CEO Lisa Su dismisses AI spending fears: 'It's the right,BLQu0a7m5us,2025-11-12 09:29,America/New_York,YouTube publish time,專訪,電視
+I30,蘇姿丰,AMD CEO Lisa Su goes one-on-one with Jim Cramer,u_BMnNXH-4w,2024-09-18 20:27,America/New_York,YouTube publish time,專訪,電視
+I33,蘇姿丰,"AMD CEO Lisa Su on Trump's AI Action Plan, Cost of Chips",NNnVxcrjlkw,2025-07-24 08:13,America/New_York,YouTube publish time,專訪,電視
+I34,蘇姿丰,AMD's CEO Wants to Chip Away at Nvidia's Lead | The Circuit ,8Ve5SAFPYZ8,2024-12-05 20:00,America/New_York,YouTube publish time,專訪,電視
+I35,納德拉,Satya Nadella — Microsoft’s AGI plan & quantum breakthrough,4GLSzuYXh6w,2025-02-19 10:59,America/New_York,YouTube publish time,專訪,podcast
+I36,納德拉,Satya Nadella – How Microsoft thinks about AGI,8-boBsWcr5A,2025-11-12 12:02,America/New_York,YouTube publish time,專訪,podcast
+I37,納德拉,Satya Nadella | BG2 w/ Bill Gurley & Brad Gerstner,9NtsnzRFJ_o,2024-12-12 13:20,America/New_York,YouTube publish time,專訪,podcast
+I39,納德拉,Satya Nadella describes how lessons from Microsoft’s history,L2OPYYthw4c,2025-11-18 04:50,America/New_York,YouTube publish time,專訪,podcast
+I40,馬斯克,"Tesla CEO Elon Musk: I'll say what I want to say, and if we ",6sUwRiIncKU,2023-05-16 19:26,America/New_York,YouTube publish time,專訪,電視
+I41,馬斯克,"‘Tesla AI Is Actually Very Advanced:’ Elon Musk on AI, China",PDy7s1SDDn4,2023-05-24 00:05,America/New_York,YouTube publish time,專訪,現場活動
+I42,馬斯克,"FULL: Elon Musk Live from the Qatar Economic Forum | Elon, I",iqd8D48mYhQ,2025-05-20 14:34,America/New_York,YouTube publish time,專訪,現場活動
+I45,黃仁勳,SIGGRAPH 2024: Jensen Huang and Mark Zuckerberg,w-cmMcMZoZ4,2024-07-29 20:39,America/New_York,YouTube publish time,專訪,現場活動

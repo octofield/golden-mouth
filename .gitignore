@@ -19,3 +19,10 @@ backup_stage3/*
 data/processed_v1/*
 results_v1/*
 work.pdf
+
+# 階段 5 更新前的備份（含回覆、DJT 未修正）
+results_stage4_replies/*
+figures_stage4_replies/*
+data/processed_stage4/*
+# 原始大檔（馬斯克 JSON、川普全貼文）
+data/raw/tweets/source/*

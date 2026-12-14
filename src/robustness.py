@@ -16,7 +16,7 @@ import numpy as np
 import pandas as pd
 
 from common import car_detail
-from config import PROC, RANDOM_STATE, RESULTS, SPEAKERS, VARIANT
+from config import ORIGINAL_CORE_SPEECH_IDS, ORIGINAL_SPEECH_IDS, PROC, RANDOM_STATE, RESULTS, SPEAKERS, VARIANT
 from evaluate import load_dataset
 
 B = 5000
@@ -130,6 +130,11 @@ def exploratory(df):
     extra = []
     _vs_placebo(extra, "H6' 演講・自家 vs 安慰劑（只含核心四人）", core[(core.發言形式 == "演講") & (core.點名類型 == "自家")])
     _own_vs_other(extra, "H7' 演講：自家 − 他家（只含核心四人）", core[core.發言形式 == "演講"])
+    # 階段 5 新增演講（馬斯克 Tesla 活動、AMD 分析師日）前的場次，和擴充前比較
+    for tag, ids in [("原場次", ORIGINAL_SPEECH_IDS), ("原 22 場", ORIGINAL_CORE_SPEECH_IDS)]:
+        sp = df[(df.發言形式 == "演講") & df.source_id.isin(ids)]
+        _vs_placebo(extra, f"H6'' 演講・自家 vs 安慰劑（只含{tag}）", sp[sp.點名類型 == "自家"])
+        _own_vs_other(extra, f"H7'' 演講：自家 − 他家（只含{tag}）", sp)
     out = pd.concat([out, pd.DataFrame(extra).assign(未校正顯著=lambda x: x["p值"] < 0.05)], ignore_index=True)
     out.to_csv(RESULTS / "robustness_exploratory.csv", index=False)
     print(out.round(3).to_string())

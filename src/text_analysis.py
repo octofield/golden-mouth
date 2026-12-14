@@ -152,9 +152,24 @@ def validation_sample(n=100):
         if filled:
             print("validation_sample.csv 已有人工填寫內容，不覆蓋")
             return
-    s = ev.sample(n, random_state=RANDOM_STATE)
-    s["片段"] = s.段落文字.str.replace(r"\s+", " ", regex=True).str[:300]
-    s[["事件編號", "發言者", "被點名公司", "點名類型", "片段"]].assign(是否真的在談該公司_請填1或0="", 備註="").to_csv(
+    s = ev.sample(n, random_state=RANDOM_STATE).copy()
+    snippets, words = [], []
+    for text, ticker in zip(s.段落文字.astype(str), s.股票代號):
+        text = re.sub(r"\s+", " ", text)
+        spans = find_companies(text).get(ticker, [])
+        if not spans:  # 理論上不會發生（事件就是比對出來的）；保險起見退回取開頭
+            snippets.append(text[:300])
+            words.append("")
+            continue
+        a, b = spans[0]
+        lo, hi = max(0, a - 150), min(len(text), b + 150)
+        snippets.append(("…" if lo > 0 else "") + text[lo:a] + "【" + text[a:b] + "】" + text[b:hi]
+                        + ("…" if hi < len(text) else ""))
+        words.append("/".join(sorted({text[x:y] for x, y in spans})))
+    s["片段"] = snippets
+    s["命中詞"] = words
+    s[["事件編號", "發言者", "發言形式", "被點名公司", "點名類型", "命中詞", "片段"]].assign(
+        是否真的在談該公司_請填1或0="", 備註="").to_csv(
         ROOT / "data" / "validation_sample.csv", index=False, encoding="utf-8-sig")
 
 

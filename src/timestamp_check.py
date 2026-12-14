@@ -6,16 +6,17 @@ speeches.csv 多數場次的開講時間來自「活動排程」，與實際開�
 1. 把每場演講的時間整體平移 ±0.5、±1、±2、±3 小時，統計有多少事件會換交易日。
 2. 平移後重算 CAR / |SCAR|，檢查主結論（H7：演講自家 − 他家）是否穩定；
    另做「剔除距離收盤 1.5 小時內」的版本。
+3. 專訪時間：E2／E3／E6 改用「只用 podcast 專訪」「專訪全部提前一個交易日」重算（timestamp_interviews.csv）。
 
 輸出：results/<版本>/timestamp_*.csv
 """
 import numpy as np
 import pandas as pd
 
-from common import car_detail, effective_day, ticker_market
+from common import car_detail, effective_day, ticker_market, trading_days
 from config import MARKET_CLOSE, MARKET_TZ, RESULTS, VARIANT
 from evaluate import load_dataset
-from robustness import cluster_boot_diff
+from robustness import _own_vs_other, _vs_placebo, cluster_boot_diff
 
 SHIFTS = [-2, -1, -0.5, 0, 0.5, 1, 2]
 
@@ -76,6 +77,49 @@ def main():
                     "自家−他家": est, "CI下界": lo, "CI上界": hi, "p值": p})
     res = pd.DataFrame(out)
     res.to_csv(RESULTS / "timestamp_sensitivity.csv", index=False)
+    print(res.round(3).to_string())
+
+    interview_check(df, sch)
+
+
+def interview_check(df, sch):
+    """3. 專訪以 YouTube 上架時間為發言時間；電視與現場活動可能早於上架。
+    E2／E3／E6 改成「只用 podcast 專訪」與「專訪全部提前一個交易日」各算一次。"""
+    pl = pd.read_csv(RESULTS / "placebo_detail.csv")[["事件編號", "安慰劑|SCAR|"]]
+    d = df.merge(pl, on="事件編號", how="left")
+    d["absSCAR"] = d.累積異常報酬.abs() / d.門檻
+    d["cluster"] = d.source_id  # 與 robustness.load() 相同
+    d["時間類型"] = d.source_id.map(sch["時間類型"]) if "時間類型" in sch else np.nan
+    iv = d.發言形式 == "專訪"
+
+    def shifted_scar(r):
+        mk = ticker_market(r.股票代號)
+        day0 = effective_day(pd.Timestamp(r.發言時間_utc).tz_localize("UTC"), mk)
+        days = trading_days(mk)
+        pos = days.searchsorted(day0)
+        if pd.isna(day0) or pos == 0:
+            return np.nan
+        c = car_detail(r.股票代號, days[pos - 1])
+        return abs(c["car"]) / (c["sd"] * np.sqrt(2)) if pd.notna(c["car"]) and pd.notna(c["sd"]) else np.nan
+
+    shifted = d.absSCAR.copy()
+    shifted[iv] = [shifted_scar(r) for _, r in d[iv].iterrows()]
+    settings = {
+        "基準（上架時間）": (d, d.absSCAR),
+        "只用 podcast 專訪": (d[~iv | (d.時間類型 == "podcast")], d.absSCAR),
+        "專訪全部提前一個交易日": (d, shifted),
+    }
+    rows = []
+    for name, (g, s) in settings.items():
+        g = g.assign(absSCAR=s.loc[g.index]).dropna(subset=["absSCAR", "安慰劑|SCAR|"])
+        n0 = len(rows)
+        _vs_placebo(rows, "E2 專訪・自家 vs 安慰劑", g[(g.發言形式 == "專訪") & (g.點名類型 == "自家")])
+        _vs_placebo(rows, "E3 專訪・他家 vs 安慰劑", g[(g.發言形式 == "專訪") & (g.點名類型 == "他家")])
+        _own_vs_other(rows, "E6 口頭（演講＋專訪）：自家 − 他家", g[g.發言形式.isin(["演講", "專訪"])])
+        for r in rows[n0:]:
+            r["設定"] = name
+    res = pd.DataFrame(rows)[["設定", "假設", "事件數", "cluster數", "估計(|SCAR|差)", "CI下界", "CI上界", "p值"]]
+    res.to_csv(RESULTS / "timestamp_interviews.csv", index=False)
     print(res.round(3).to_string())
 
 

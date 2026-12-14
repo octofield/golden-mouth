@@ -21,7 +21,7 @@ BLUE, ORANGE, GRAY, TEXT2 = "#257de0", "#f47230", "#9c9c9c", "#666666"
 
 
 def fig_ranking():
-    """影響力排行榜：事件數 ≥ 30 的發言者，事件日 |SCAR| vs 同股票隨機非事件日（安慰劑）。"""
+    """影響力排行榜：事件數 ≥ 30 的發言者，事件日 |SCAR| vs 同股票非事件日（安慰劑）。"""
     r = pd.read_csv(RESULTS / "speaker_ranking.csv").set_index("發言者")
     keep = r[r.納入排名].index
     s = pd.read_csv(RESULTS / "placebo_summary.csv")
@@ -36,7 +36,7 @@ def fig_ranking():
     ax.set_yticks(range(len(s)), s.組別)
     ax.set_xlabel("平均 |SCAR|（CAR ÷ 該股平常兩日波動）")
     ax.scatter([], [], s=60, color=BLUE, label="發言事件（95% CI）")
-    ax.scatter([], [], s=60, facecolor="white", edgecolor=ORANGE, linewidth=2, label="同股票隨機非事件日")
+    ax.scatter([], [], s=60, facecolor="white", edgecolor=ORANGE, linewidth=2, label="同股票非事件日")
     # 圖例放在圖外上方，避免蓋到 n= 標籤
     ax.legend(loc="lower left", bbox_to_anchor=(0, 1.0), ncol=2, frameon=False, fontsize=9)
     ax.set_title("誰的嘴最靈？標準化後各發言者的股價反應大小", loc="left", fontsize=11, pad=24)
@@ -61,7 +61,7 @@ def fig_context():
         ax.text(max(row.CI上界, 0) + 0.03, i, f"n={int(row.事件數)}", va="center", color=TEXT2, fontsize=9)
     ax.axvline(0, color="#999999", lw=1)
     ax.set_yticks(range(len(s)), s.組別)
-    ax.set_xlabel("|SCAR| 差異：事件 − 同股票隨機非事件日（95% CI，逐筆 bootstrap）")
+    ax.set_xlabel("|SCAR| 差異：事件 − 同股票非事件日（95% CI，逐筆 bootstrap）")
     ax.set_title("在什麼情境下嘴才有用？（藍：CI 不含 0）", loc="left", fontsize=11)
     fig.tight_layout()
     fig.savefig(FIGS / "fig_context.png", dpi=300)

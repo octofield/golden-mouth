@@ -9,9 +9,9 @@ from build_events_tweets import load_tweets
 from common import effective_day, find_companies, load_company_dict, ticker_market
 from config import ALL_SPEAKERS, PROC, RAW
 
-SOURCES = [  # (發言者, 檔名, 平台)
-    ("馬斯克", "musk_posts_all.csv", "X"),
-    ("川普", "trump_posts_all.csv", "Truth Social"),
+SOURCES = [  # (發言者, 檔名, 平台)；由 scripts/convert_posts.py 產生，全部發言者都只用原創貼文＋引用（不含回覆）
+    ("馬斯克", "musk_x_original.csv", "X"),
+    ("川普", "trump_posts_2023_2025.csv", "Truth Social"),  # 另含少數 X 貼文（同日同公司合併成一筆）
     ("納德拉", "x_satyanadella.csv", "X"),
     ("蘇姿丰", "x_LisaSu.csv", "X"),
     ("皮查伊", "x_sundarpichai.csv", "X"),

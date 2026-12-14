@@ -40,6 +40,10 @@ BONUS = {
 }
 ALL_SPEAKERS = {**SPEAKERS, **BONUS}
 
+# 階段 5 新增演講（S23–S28：馬斯克 Tesla 活動、AMD 分析師日）之前的演講場次，供敏感度比較
+ORIGINAL_CORE_SPEECH_IDS = [f"S{i:02d}" for i in range(1, 23)]                   # 階段 3：核心四人 22 場
+ORIGINAL_SPEECH_IDS = ORIGINAL_CORE_SPEECH_IDS + ["I01", "I02", "I03", "I08", "I09"]  # 階段 4：再加 Google I/O、DevDay
+
 # 大盤：台股用加權指數，美股用 NASDAQ Composite（費半做穩健性檢查）
 MARKET_INDEX = {"TW": "^TWII", "US": "^IXIC"}
 ROBUST_INDEX = {"US": "^SOX"}

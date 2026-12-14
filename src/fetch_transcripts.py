@@ -9,7 +9,9 @@ from config import ROOT, RAW
 
 
 def main():
-    speeches = pd.read_csv(ROOT / "data" / "speeches.csv")
+    # 演講與專訪（含 Bonus 大會）都讀；已有逐字稿的跳過
+    speeches = pd.concat([pd.read_csv(ROOT / "data" / "speeches.csv"),
+                          pd.read_csv(ROOT / "data" / "interviews.csv")], ignore_index=True)
     out_dir = RAW / "transcripts"
     out_dir.mkdir(parents=True, exist_ok=True)
     api = YouTubeTranscriptApi()

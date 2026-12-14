@@ -16,7 +16,7 @@ TIME_COLS = ["createdAt", "created_at", "date", "Date", "timestamp", "datetime"]
 
 
 def load_tweets(path):
-    df = pd.read_csv(path, low_memory=False)
+    df = pd.read_csv(path, low_memory=False, encoding="utf-8-sig")  # 容許 Excel 存檔帶 BOM 的 CSV
     tcol = next(c for c in TEXT_COLS if c in df.columns)
     dcol = next(c for c in TIME_COLS if c in df.columns)
     out = pd.DataFrame({"text": df[tcol].fillna("").astype(str), "ts": pd.to_datetime(df[dcol], utc=True, errors="coerce")})

@@ -10,3 +10,5 @@ transformers>=5.0
 tokenizers
 huggingface_hub
 ftfy             # 修正逐字稿與貼文的亂碼
+youtube-transcript-api  # 抓 YouTube 字幕（fetch_transcripts.py）
+yt-dlp           # 讀影片資訊與直播開始時間

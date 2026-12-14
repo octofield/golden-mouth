@@ -18,3 +18,4 @@ python models_bert.py          # BERT / FinBERT / mBERT 向量 + SVM（向量依
 python compare_models.py
 python clustering.py
 python figures.py
+python validation_precision.py # 事件偵測精確率（validation_sample.csv 還沒人填時自動略過）

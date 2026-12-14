@@ -153,15 +153,26 @@ if __name__ == "__main__":
     main()
 
 
-def placebo(n_draw=30):
-    """安慰劑檢定：同一檔股票隨機挑非事件日，計算 |SCAR| 與「有反應比例」，作為『沒有發言時』的基準。"""
-    from common import abnormal_returns, ticker_market, trading_days
-    from config import EST_WINDOW
+def placebo():
+    """安慰劑檢定：同一檔股票的非事件日 |SCAR| 與「有反應比例」，作為『沒有發言時』的基準。
+
+    用該股期間內「所有」合格的非事件日取平均（不抽樣）。原本每筆事件隨機抽 30 天，|SCAR| 分布厚尾，
+    抽樣誤差可讓 E1 等檢定的估計值差到 ±0.04，且事件重新編號就會改變結果；改用全部候選日後沒有抽樣誤差、結果固定。
+    """
+    from common import ticker_market, trading_days
     df = load_dataset()
     df["absSCAR"] = df.累積異常報酬.abs() / df.門檻
     df["有反應"] = df.標籤 != "沒反應"
     from make_labels import exclusion_days
     macro_days, earn = exclusion_days()
+    cache = {}  # (股票, 日期) → |SCAR|，同一檔股票的候選日在不同事件間大量重複
+
+    def scar(ticker, day):
+        if (ticker, day) not in cache:
+            c, sd, n = car(ticker, day)
+            cache[(ticker, day)] = abs(c) / (sd * np.sqrt(2)) if pd.notna(c) and pd.notna(sd) else np.nan
+        return cache[(ticker, day)]
+
     rows = []
     for _, r in df.iterrows():
         mk = ticker_market(r.股票代號)
@@ -171,14 +182,8 @@ def placebo(n_draw=30):
         bad = macro_days[mk] | earn.get(r.股票代號, set())
         nxt = pd.Series(days[1:].tolist() + [pd.NaT], index=days)
         ok = [d for d in days if d != pd.Timestamp(r.對應交易日) and d not in bad and nxt[d] not in bad]
-        cand = pd.DatetimeIndex(ok)
-        pick = rng.choice(len(cand), size=n_draw, replace=False)
-        vals = []
-        for k in pick:
-            c, sd, n = car(r.股票代號, cand[k])
-            if pd.notna(c) and pd.notna(sd):
-                vals.append(abs(c) / (sd * np.sqrt(2)))
-        vals = np.array(vals)
+        vals = np.array([scar(r.股票代號, d) for d in ok])
+        vals = vals[~np.isnan(vals)]
         rows.append({"事件編號": r.事件編號, "發言者": r.發言者, "點名類型": r.點名類型, "發言形式": r.發言形式,
                      "事件|SCAR|": r.absSCAR, "安慰劑|SCAR|": vals.mean(), "事件有反應": r.有反應,
                      "安慰劑有反應比例": (vals > 1).mean()})
