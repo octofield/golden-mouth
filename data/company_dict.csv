@@ -3,10 +3,10 @@ NVDA,US,輝達,NVIDIA|Nvidia|NVDA|Jensen Huang|Jensen|GeForce|輝達,nvidia|$nvd
 AMD,US,超微,AMD|Advanced Micro Devices|Lisa Su|Radeon|Ryzen|Instinct MI300|MI300X|MI300|MI325X|MI350|MI355X|(?<!美)超微,$amd,ai_chip
 MSFT,US,微軟,Microsoft|MSFT|Azure|Satya Nadella|Satya|Copilot|LinkedIn|微軟,microsoft|$msft,cloud
 TSLA,US,特斯拉,Tesla|TSLA|Cybertruck|Model Y|Model 3|特斯拉,tesla|$tsla,ev
-INTC,US,英特爾,Intel|INTC|Xeon|英特爾,intel|$intc,ai_chip
+INTC,US,英特爾,INTC|Xeon|英特爾|(?<!Big )(?<!Obama )(?<![A-Za-z0-9])I[nN][tT][eE][lL](?![A-Za-z0-9])(?! [Aa]gents)(?! AGENTS)(?! [Cc]hief)(?! CHIEF)(?! [Cc]ommunity)(?! [Cc]ommittee)(?! must)(?! hitmen),$intc,ai_chip
 AAPL,US,蘋果,Apple|AAPL|iPhone|蘋果,$aapl,device
 GOOGL,US,Alphabet,Google|Alphabet|GOOGL|DeepMind|Gemini|谷歌,google|$googl,cloud
-AMZN,US,亞馬遜,Amazon|AWS|Amazon Web Services|AMZN|亞馬遜,$amzn,cloud
+AMZN,US,亞馬遜,(?<!in the )(?<![A-Za-z0-9])Amazon(?![A-Za-z0-9])(?! jungle)(?! rainforest)(?! [Rr]iver)|AWS|Amazon Web Services|AMZN|亞馬遜,$amzn,cloud
 META,US,Meta,Meta|Facebook|Instagram|WhatsApp|Zuckerberg|Llama|臉書,$meta,cloud
 ORCL,US,甲骨文,Oracle|ORCL|Larry Ellison|甲骨文,$orcl,cloud
 AVGO,US,博通,Broadcom|AVGO|博通,broadcom,ai_chip
@@ -30,7 +30,7 @@ UBER,US,Uber,Uber,,platform
 NFLX,US,Netflix,Netflix,netflix,platform
 RIVN,US,Rivian,Rivian,rivian,ev
 F,US,福特,Ford Motor|Ford|福特,,ev
-GM,US,通用汽車,General Motors|GM|通用汽車,,ev
+GM,US,通用汽車,General Motors|(?<!less )(?<![A-Za-z0-9])GM(?![A-Za-z0-9])(?! of )|通用汽車,,ev
 TM,US,豐田,Toyota|豐田,toyota,ev
 DIS,US,迪士尼,Disney|迪士尼,,platform
 2330.TW,TW,台積電,TSMC|台積電|Taiwan Semiconductor|TSM,tsmc,ai_chip
@@ -102,7 +102,7 @@ MAT,US,美泰,Mattel,mattel,consumer
 HOG,US,哈雷,Harley-Davidson|Harley Davidson,harley,consumer
 DJT,US,川普媒體科技,Trump Media|Truth Social,truth social|$djt,media
 JPM,US,摩根大通,JPMorgan|JP Morgan|Jamie Dimon,jpmorgan,finance
-GS,US,高盛,Goldman Sachs|Goldman,goldman,finance
+GS,US,高盛,Goldman Sachs,goldman sachs,finance
 BAC,US,美國銀行,Bank of America,bank of america,finance
 PFE,US,輝瑞,Pfizer,pfizer,pharma
 MRNA,US,莫德納,Moderna,moderna,pharma

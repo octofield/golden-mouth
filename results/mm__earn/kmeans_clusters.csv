@@ -1,9 +1,9 @@
 群,事件數,代表詞,演講比例,自家比例,主要發言者,平均|SCAR|,漲,跌,有反應比例
-0,158,"like, know, think, uh, um, going, right, just, mean, yeah, people, kind",0.2468354430379747,0.17088607594936708,馬斯克,0.7339981466354286,0.1518987341772152,0.12658227848101267,0.27848101265822783
-1,368,"team, just, love, ai, congratulations, grok, vote, new, congrats, awesome, best, car",0.22826086956521738,0.46195652173913043,馬斯克,0.6993005415270798,0.125,0.10054347826086957,0.22554347826086957
-2,98,"仁勳, 黃仁, 台灣, 供應, 合作, 應鏈, 夥伴, 工廠, 製造, 非常, ai, 技術",0.0,0.14285714285714285,黃仁勳,0.643139630832261,0.11224489795918367,0.12244897959183673,0.23469387755102042
-3,115,"trump, news, fake, fake news, failing, president, election, president trump, kamala, just, cnn, donald trump",0.0,0.06086956521739131,川普,0.6779673998531931,0.14782608695652175,0.10434782608695652,0.25217391304347825
-4,201,"ai, we're, data, models, cloud, new, today, just, use, world, really, computing",0.9303482587064676,0.13930348258706468,黃仁勳,0.7083257312519964,0.10945273631840796,0.11940298507462686,0.22885572139303484
-5,232,"great, america, president, election, people, united, biden, states, united states, left, voice, make",0.004310344827586207,0.1724137931034483,川普,0.6553036852844778,0.12931034482758622,0.07758620689655173,0.20689655172413793
-6,20,"propaganda, pure propaganda, pure, evil, woke, specializes, misleading, mouthpiece, irrelevant, isn't, interesting, far left",0.0,0.05,馬斯克,0.5171098856146178,0.1,0.05,0.15
-7,33,"self-driving, try, feels, supervised, supervised self-driving, cars, blow mind, self-driving cars, blow, feels like, far, magic",0.06060606060606061,0.8787878787878788,馬斯克,0.9399452016112679,0.18181818181818182,0.15151515151515152,0.3333333333333333
+0,160,"trump, president, news, fake, failing, great, fake news, thank, left, america, united, united states",0.0,0.0875,川普,0.6515724915122207,0.14375,0.0875,0.23125
+1,204,"ai, we're, data, cloud, models, new, just, world, today, like, really, going",0.9215686274509803,0.14215686274509803,黃仁勳,0.7032729479433677,0.10784313725490197,0.11764705882352941,0.22549019607843138
+2,71,"election, biden, kamala, trump, joe, harris, interview, campaign, interference, crooked, joe biden, kamala harris",0.0,0.07042253521126761,川普,0.5241263542225972,0.09859154929577464,0.08450704225352113,0.18309859154929578
+3,149,"like, know, think, um, uh, just, right, going, yeah, mean, people, kind",0.21476510067114093,0.15436241610738255,馬斯克,0.726577418898587,0.14093959731543623,0.1342281879194631,0.2751677852348993
+4,465,"team, great, just, ai, love, congratulations, america, new, grok, vote, congrats, best",0.18924731182795698,0.432258064516129,馬斯克,0.7248307132123576,0.13978494623655913,0.0989247311827957,0.23870967741935484
+5,21,"propaganda, pure propaganda, pure, evil, woke, far left, specializes, misleading, mouthpiece, irrelevant, left, isn't",0.0,0.047619047619047616,馬斯克,0.5005935865723675,0.09523809523809523,0.047619047619047616,0.14285714285714285
+6,98,"仁勳, 黃仁, 台灣, 供應, 合作, 應鏈, 夥伴, 工廠, 製造, 非常, ai, 技術",0.0,0.14285714285714285,黃仁勳,0.6431396308322621,0.11224489795918367,0.12244897959183673,0.23469387755102042
+7,34,"self-driving, try, feels, supervised, cars, supervised self-driving, blow mind, self-driving cars, blow, feels like, far, ai",0.08823529411764706,0.8529411764705882,馬斯克,0.9276200729536669,0.17647058823529413,0.14705882352941177,0.3235294117647059
