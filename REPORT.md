@@ -39,6 +39,27 @@
 | 2 | 哪些情境（講自家／講別家、演講／貼文）反應比較大？ | 分組比較、預先設定的假設檢定 |
 | 3 | 文字內容能不能解釋或預測反應？ | 文字特徵迴歸、分類模型（TF-IDF、BERT 系列） |
 
+### 1.1 相關研究
+
+**名人發言與股價**：過去的研究結論並不一致。
+
+| 研究 | 對象 | 主要發現 | 和本研究的關係 |
+|---|---|---|---|
+| Ge, Kurov & Wolfe (2019) | 川普點名公司的推文（2016-11 至 2017-07） | 推文會推動股價、成交量與波動，但價格影響在幾天內消退 | 不一致：本研究的川普組不顯著（E1），但期間與樣本不同 |
+| Brans & Scholtens (2020) | 川普點名公司的推文（約 100 則） | 支持性推文沒有顯著效果；強烈負面的推文之後市值下跌 | 部分一致：本研究平均也不顯著，但沒有單獨檢定強烈負面的貼文 |
+| Cunha, Lobão & Alves (2025) | 馬斯克談特斯拉的推文（十年、3,158 則） | 對特斯拉股價沒有顯著影響 | 一致：本研究的馬斯克組不顯著（H2） |
+| Strauss & Smith (2019) | 特斯拉新電池發表前後四天的個案 | 市場反應來自商業事件與市場預期，而不是媒體的後續報導 | 支持 5.5 節的解讀：講自家的反應可能來自發表會本身 |
+
+這些研究都只看一位發言者、以社群貼文或新聞為主。本研究同時比較 8 位發言者與 4 種發言形式（演講、專訪、貼文、媒體談話）。
+
+**文字與股價**：Tetlock (2007) 發現《華爾街日報》專欄的悲觀程度可以預測股價短期下跌與之後的回升。
+Loughran & McDonald (2011) 指出一般用途的情緒詞典會誤判財經文字，因此本研究的情緒特徵採用以財經語料訓練的 FinBERT（Huang, Wang & Yang, 2023），
+並與通用的 BERT（Devlin et al., 2019）比較。
+
+**研究方法**：異常報酬的計算依循標準的事件研究法（Brown & Warner, 1985；MacKinlay, 1997）。
+多重比較採用 Holm (1979) 校正。同一場演講內的事件彼此相關，因此以組為單位重抽；
+Cameron, Gelbach & Miller (2008) 指出組數很少（約 5–30 組）時，標準檢定容易過度拒絕虛無假設，這也是我們對只有 11 組的 H4 保守解讀的原因。
+
 ---
 
 ## 2. 資料來源
@@ -347,7 +368,7 @@ H6 在加入 Tesla 活動與 AMD 分析師日後才變得顯著，而且 5 個�
 修正後差異為 −0.099，Holm p = 0.15，不顯著。這說明了資料品質檢查的重要性：一個顯著結果可能來自詞典誤判與抽樣運氣。
 
 **媒體談話**：黃仁勳在台灣媒體提到輝達的 14 筆事件，**全部**沒有反應（|SCAR| 平均 0.33，平常日 0.71）。
-台灣媒體的二手轉述對美股輝達幾乎沒有新資訊，符合預期。
+如果二手轉述只是沒有新資訊，波動應該和平常日差不多，而不是明顯更低；這裡只有 14 筆，原因不明，不宜過度解讀。
 
 **台股外溢**：
 
@@ -539,6 +560,7 @@ H6 在加入 Tesla 活動與 AMD 分析師日後才變得顯著，而且 5 個�
 | 事件偵測精確率尚未人工驗證 | 不確定詞典誤判的比例 | 完成 100 筆人工標註 |
 | 詞典已知漏判與灰色地帶 | 川普只有連結的英特爾貼文漏判 1 筆；「#1 on Amazon」、引用「CBS News poll」是否算點名尚未決定 | 組內決定標準後重跑 |
 | 只用日資料 | 無法看到幾分鐘內的反應 | 使用盤中資料 |
+| 沒有單獨檢定強烈負面的川普貼文 | Brans & Scholtens (2020) 發現效果集中在這類推文，平均後可能被稀釋 | 依情緒強度分組，另外檢定 |
 
 ---
 
@@ -555,6 +577,23 @@ AR_MODEL=market_adj EXCLUDE_MODE=earn bash run_all.sh   # 其他版本依此類�
 ```
 
 程式結構、輸出檔案與各版本的位置見 [README.md](README.md)。所有隨機程序都固定亂數種子，結果可重現。
+
+---
+
+## 參考文獻
+
+1. Brans, H., & Scholtens, B. (2020). Under his thumb: The effect of President Donald Trump's Twitter messages on the US stock market. *PLOS ONE, 15*(3), e0229931. https://doi.org/10.1371/journal.pone.0229931
+2. Brown, S. J., & Warner, J. B. (1985). Using daily stock returns: The case of event studies. *Journal of Financial Economics, 14*(1), 3–31. https://doi.org/10.1016/0304-405X(85)90042-X
+3. Cameron, A. C., Gelbach, J. B., & Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. *Review of Economics and Statistics, 90*(3), 414–427. https://doi.org/10.1162/rest.90.3.414
+4. Cunha, A. M., Lobão, J., & Alves, J. (2025). Social media, market regulation and CEO influence: Lessons for market efficiency. *Corvinus Journal of Sociology and Social Policy, 16*(1), 3–27. https://doi.org/10.14267/CJSSP.2025.1.1
+5. Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. *Proceedings of NAACL-HLT 2019*, 4171–4186. https://doi.org/10.18653/v1/N19-1423
+6. Ge, Q., Kurov, A., & Wolfe, M. H. (2019). Do investors care about presidential company-specific tweets? *Journal of Financial Research, 42*(2), 213–242. https://doi.org/10.1111/jfir.12177
+7. Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65–70.
+8. Huang, A. H., Wang, H., & Yang, Y. (2023). FinBERT: A large language model for extracting information from financial text. *Contemporary Accounting Research, 40*(2), 806–841. https://doi.org/10.1111/1911-3846.12832
+9. Loughran, T., & McDonald, B. (2011). When is a liability not a liability? Textual analysis, dictionaries, and 10-Ks. *Journal of Finance, 66*(1), 35–65. https://doi.org/10.1111/j.1540-6261.2010.01625.x
+10. MacKinlay, A. C. (1997). Event studies in economics and finance. *Journal of Economic Literature, 35*(1), 13–39.
+11. Strauss, N., & Smith, C. H. (2019). Buying on rumors: How financial news flows affect the share price of Tesla. *Corporate Communications: An International Journal, 24*(4), 593–607. https://doi.org/10.1108/CCIJ-09-2018-0091
+12. Tetlock, P. C. (2007). Giving content to investor sentiment: The role of media in the stock market. *Journal of Finance, 62*(3), 1139–1168. https://doi.org/10.1111/j.1540-6261.2007.01232.x
 
 ---
 
