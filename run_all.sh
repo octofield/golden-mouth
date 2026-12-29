@@ -17,5 +17,6 @@ python models_traditional.py   # 傳統分類
 python models_bert.py          # BERT / FinBERT / mBERT 向量 + SVM（向量依事件編號快取，只算一次）
 python compare_models.py
 python clustering.py
+python speaker_id.py            # 遮住公司名與姓名後，文字能不能認出講者
 python figures.py
 python validation_precision.py # 事件偵測精確率（validation_sample.csv 還沒人填時自動略過）
